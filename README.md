@@ -1,74 +1,67 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
+<a href="https://eshaananand.github.io"><img width="100%" src="https://i.imgur.com/iXuL1HG.png" alt="Banner"/></a>
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Eshaan</h1>
-
-<h3 align="center">I am a final year student at KIIT University, Bhubaneswar. I am a Computer Science student improving skills with every passing day. I love to connect with new people and admire everyone having passion for coding. I am mostly found sitting in front of my laptop writing codes, watching fiction movies or strumming my guitar.</h3>
-
-
-## 🙋‍♂️ About Me
-
-- 🌱 I’m currently learning **Data Structures and Algorithms.**
-
-- 👯 I’m looking to collaborate on **OpenSource Projects**
-
-- 👨‍💻 All of my projects are available at **Help me make me my porfolio!!!**
-
-- 📫 How to reach me **eshaananand2911@gmail.com**
-- 
-
-
-## 📄 Experience
-
-- **Ex-Android Developer Lead at Microsoft Learn Student Ambassadors KiiT**
-
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="wave">, I'm Eshaan</h1>
 
 <p align="center">
-    <a href="https://github.com/eshaananand/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Eshaan Anand's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=eshaananand&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
+  <a href="https://eshaananand.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=4F8CFF&center=true&vCenter=true&width=620&lines=Backend+%26+systems+engineer;I+like+hard+problems+and+clean+fixes;Always+building+something+new" alt="Backend and systems engineer. I like hard problems and clean fixes. Always building something new."/>
+  </a>
 </p>
 
-
-## 📊 My Github Stats
-
-  <br/>
-    <a href="https://github.com/eshaananand/github-readme-stats"><img alt="Eshaan Anand's Github Stats" src="https://github-readme-stats.vercel.app/api?username=eshaananand&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-
-
-<br/>
-<br/>
-
-
-
-## 📲 Connect with me on social media 
-<p align="left">
-  <a target="_blank"href="https://www.linkedin.com/in/eshaan-anand-9a85371b7//"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-  <a target="_blank"href="https://www.facebook.com/eshaan.anand.656img src="https://img.shields.io/badge/-FACEBOOK-0066ff?&style=for-the-badge&logo=facebook&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-  <a target="_blank"href="https://github.com/eshaananand"><img src="https://img.shields.io/badge/GitHub-black.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-  <a target="_blank"href="https://www.instagram.com/eshaananand/"><img src="https://img.shields.io/badge/-INSTAGRAM-cc0099?&style=for-the-badge&logo=instagram&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-  <a href="https://twitter.com/anand_eshaan"><img src="https://img.shields.io/badge/-TWITTER-1ca0f1?&style=for-the-badge&logo=twitter&logoColor=white"/></a>&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-  <a href="eshaananand2911@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  
+<p align="center">
+  <a href="https://eshaananand.github.io"><img src="https://img.shields.io/badge/Portfolio-eshaananand.github.io-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/eshaan-anand2911/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:eshaananand2911@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+## About me
 
+I'm a software engineer who enjoys the part of the job where something is broken, slow or missing, and the fix isn't obvious yet. Most of my work is on the backend: services, APIs, data pipelines and the systems that keep them running. I also build small apps end to end when I want something that doesn't exist.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=eshaananand&show_icons=true&locale=en&layout=compact" alt="eshaananand" /></p>
+- 🧩 I like problem solving more than any one language or framework
+- 🛠️ I build things to learn them, then keep the ones that turn out useful
+- 🔭 Always trying something new: a tool, a stack, or a better way to do an old thing
+- 🌐 Everything I've built and worked on is at **[eshaananand.github.io](https://eshaananand.github.io)**
 
+## What I work with
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=eshaananand" alt="eshaananand" /></a> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,mysql,postgres,mongodb,docker,kubernetes,py,flutter,dart,git,grafana&perline=7" alt="Java, Spring, Kafka, Redis, MySQL, PostgreSQL, MongoDB, Docker, Kubernetes, Python, Flutter, Dart, Git, Grafana"/>
+</p>
 
-<p align="center"><a target="blank"><img src="https://visitor-badge.laobi.icu/badge?page_id=eshaananand"></a></p>
-<br/>
-<br/>
+| Area | Tools |
+| --- | --- |
+| Backend & microservices | Java, Spring Boot, REST APIs, Kafka, Redis, Go, Python |
+| Data | MySQL, PostgreSQL, MongoDB, Apache Spark / PySpark |
+| DevOps & observability | Docker, Kubernetes, Grafana, CI/CD |
+| Apps | Flutter, Dart, Android |
 
+## Things I've built
 
-<br/>
-<br/>
-                                                                                              
+| Project | What it is |
+| --- | --- |
+| **ChefLens** | AR food discovery with a backend-first menu and restaurant platform |
+| **Kharcha** | Offline expense tracker that turns bank SMS into a categorised spending log |
+| **[Office Days](https://eshaananand.github.io/office-days/)** | One-tap tracker for office days, live on the web · [source](https://github.com/eshaananand/office-days) |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=eshaananand&show_icons=true&locale=en" alt="eshaananand" /></p>
+More, with details, on my **[portfolio](https://eshaananand.github.io)**.
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=eshaananand&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
+</p>
+
+## Say hello
+
+If you're working on something interesting, or stuck on something annoying, I'm happy to talk.
+
+<p>
+  <a href="https://eshaananand.github.io"><img src="https://img.shields.io/badge/Portfolio-4F8CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/eshaan-anand2911/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/eshaananand/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://twitter.com/anand_eshaan"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:eshaananand2911@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center"><img src="https://visitor-badge.laobi.icu/badge?page_id=eshaananand" alt="Profile views"/></p>
